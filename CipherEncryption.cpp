@@ -48,6 +48,7 @@ int main() {
     cout << "Enter choice: ";
     cin >> choice;
     cin.ignore(); 
+    
 
     cout << "Enter text (lowercase): ";
     getline(cin, text);
